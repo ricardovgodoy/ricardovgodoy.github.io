@@ -12,4 +12,4 @@ Our paper [“On the Impact of Different Light Wavelengths in Decoding Grip Forc
 
 We compared green, near-infrared, and alternating light configurations for continuous grip-force prediction using four machine learning methods. Convolutional neural networks gave the best decoding performance under green light. We found no significant difference between the single green and near-infrared wavelengths, while switching artifacts prevented conclusions about the alternating configurations.
 
-The abstract is available on the [publication page]({{ '/publication/2026-lmg-grip-forces' | relative_url }}). I’ll add the paper link when it becomes available.
+[Read the paper on IEEE Xplore](https://ieeexplore.ieee.org/document/11845805).
