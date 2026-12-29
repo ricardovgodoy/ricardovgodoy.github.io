@@ -72,15 +72,15 @@
   homepage_resource: true
   area: "Manipulation benchmarks"
   title: "HiveBoard: Modular benchmarks for robotic and prosthetic manipulation"
-  summary: "A modular, 3D-printed benchmark board for evaluating robot grippers, hands, and prostheses on industrial mechanisms, with reusable simulation assets."
+  summary: "A 3D-printable benchmark for robotic and prosthetic manipulation, with simulation environments and demonstrations for training manipulation policies."
   image: "/images/projects/hiveboard-print-to-use.webp"
   media_webm: "/images/projects/hiveboard-print-to-use.webm"
   media_mp4: "/images/projects/hiveboard-print-to-use.mp4"
   media_poster: "/images/projects/hiveboard-print-to-use.webp"
   image_alt: "HiveBoard with a ball-valve attachment installed in the hexagonal board"
   evidence:
-    - "13 interchangeable attachments"
-    - "Four manipulation platforms"
+    - "12 interchangeable attachments"
+    - "13 test conditions"
   components:
     - "Modular hexagonal benchmark board"
     - "Torque, precision, and composed-assembly tasks"

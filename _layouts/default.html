@@ -4,17 +4,20 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{% if page.url == '/' %}Ricardo V. Godoy — Robotics Researcher{% elsif page.title %}{{ page.title }} · Ricardo V. Godoy{% else %}Ricardo V. Godoy{% endif %}</title>
-  <meta name="description" content="{{ page.description | default: site.description | default: 'Robotics researcher focused on Physical AI, manipulation, and shared control.' }}">
+  <meta name="description" content="{{ page.description | default: site.description | escape }}">
+  {% if page.url == '/' or page.url == '/research/' %}
+  <meta name="keywords" content="{{ site.research_topics | join: ', ' | escape }}">
+  {% endif %}
   <meta name="author" content="Ricardo Vilela de Godoy">
   <meta property="og:title" content="{{ page.title | default: site.name }}">
-  <meta property="og:description" content="{{ page.description | default: site.description }}">
+  <meta property="og:description" content="{{ page.description | default: site.description | escape }}">
   {% assign social_image = page.og_image | default: site.og_image %}
   <meta property="og:image" content="{{ social_image | absolute_url | escape }}">
   <meta property="og:url" content="{{ page.url | absolute_url }}">
   <meta property="og:type" content="website">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="{{ page.title | default: site.name }}">
-  <meta name="twitter:description" content="{{ page.description | default: site.description }}">
+  <meta name="twitter:description" content="{{ page.description | default: site.description | escape }}">
   <meta name="twitter:image" content="{{ social_image | absolute_url | escape }}">
   <script type="application/ld+json">
   {
@@ -24,10 +27,11 @@
     "url": "{{ site.url }}",
     "jobTitle": "Postdoctoral Researcher",
     "affiliation": { "@type": "Organization", "name": "University of São Paulo" },
+    "knowsAbout": {{ site.research_topics | jsonify }},
     "sameAs": [
       "https://scholar.google.com/citations?user=vVXZEB8AAAAJ",
       "https://orcid.org/0000-0002-5323-9299",
-      "https://github.com/ricardovgodoy",
+      "https://github.com/{{ site.author.github }}",
       "https://www.linkedin.com/in/ricardo-vilela-de-godoy"
     ]
   }
