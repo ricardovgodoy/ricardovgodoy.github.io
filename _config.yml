@@ -12,7 +12,8 @@ site_theme               : "default"
 title                    : "Dr. Ricardo Vilela de Godoy"
 title_separator          : "-"
 name                     : &name "Ricardo Vilela de Godoy"
-description              : &description "Robotics researcher working on manipulation, locomanipulation, shared autonomy, teleoperation, and wearable sensing."
+description              : &description "Ricardo V. Godoy, postdoctoral researcher at the University of São Paulo. Robot learning and shared autonomy for manipulation, locomanipulation, and prosthetic control."
+research_topics          : ["Robot learning", "Shared autonomy", "Robotic manipulation", "Locomanipulation", "Teleoperation", "Prosthetic control"]
 url                      : https://www.ricardovgodoy.com # the base hostname & protocol for your site e.g. "https://[your GitHub username].github.io" or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "ricardovgodoy/ricardovgodoy.github.io"
@@ -25,7 +26,7 @@ author:
   avatar           : "new_profile_new2.JPG"
   name             : "Dr. Ricardo Vilela de Godoy"
   pronouns         : # example: "she/her"  
-  bio              : "Postdoctoral researcher at the University of São Paulo working on manipulation and locomanipulation for inspection and field robotics. Research includes shared control, teleoperation, EMG, lightmyography, motion capture, and vision."
+  bio              : "I work on robot learning and shared autonomy for manipulation and locomanipulation, with applications in offshore inspection and maintenance. I also use EMG and lightmyography to control prosthetic hands."
   location         : "Brazil"
   employer         : "University of São Paulo"
   uri              : # URL
@@ -140,7 +141,7 @@ facebook:
   app_id                 :
   publisher              :
 og_image                 : "/images/projects/shared-autonomy-hero.jpg"
-og_description           : "Learning-enabled robotics for manipulation, locomanipulation, and human-guided autonomy."
+og_description           : *description
 # For specifying social profiles
 # - https://developers.google.com/structured-data/customize/social-profiles
 social:

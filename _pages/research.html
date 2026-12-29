@@ -1,15 +1,15 @@
 ---
 layout: default
 title: "Research"
-description: "Robotic systems for manipulation, locomanipulation, field robotics, and human–robot interaction."
+description: "Robot learning and shared autonomy for manipulation and locomanipulation, from policy training in simulation to teleoperation and prosthetic control."
 permalink: /research/
 ---
 
 <section class="page-header research-header">
   <div class="container">
     <div class="section-label">Research</div>
-    <h1 class="page-header__title">Robotic systems for manipulation, locomanipulation, and human–robot interaction</h1>
-    <p class="page-header__desc">Grasp perception, motion planning, and operator interfaces for robotic and prosthetic control.</p>
+    <h1 class="page-header__title">Robot learning and shared autonomy</h1>
+    <p class="page-header__desc">Manipulation and locomanipulation for offshore inspection and maintenance, and human–machine interfaces for prosthetic control.</p>
   </div>
 </section>
 
@@ -26,7 +26,8 @@ permalink: /research/
       <div class="research-line__content">
         <div class="section-label">Robot autonomy</div>
         <h2>Manipulation, locomanipulation, and robot learning</h2>
-        <p>I study how mobile manipulators perceive and interact with objects when geometry is only partially observed. Current methods combine object segmentation and shape completion with 6-DoF grasp estimation, volumetric obstacle mapping, and collision-aware motion planning for reaching and grasping.</p>
+        <p>On <a href="#hiveboard">HiveBoard</a>, we train manipulation policies in simulation using <a href="https://github.com/hiveboard-bench/hiveboard-rl">reinforcement learning (RL)</a>. We also <a href="https://github.com/hiveboard-bench/hiveboard_pi">fine-tuned π₀.₅</a>, a vision-language-action (VLA) model, on 359 demonstrations and evaluated it on a Franka Research 3.</p>
+        <p>For mobile manipulation, I use object segmentation and shape completion to estimate 6-DoF grasps from partial RGB-D observations. A volumetric map of nearby obstacles guides collision-aware motion planning.</p>
         <p>In our CoRL 2026 paper, we study the relationship between policy representations and locomotion smoothness during sim-to-real transfer. Related work conditions traversability estimates on the robot's morphology and physical capabilities.</p>
         <div class="research-line__work">
           <a href="#language-guided-manipulation"><strong>Language-guided mobile manipulation</strong><span>Target grounding, partial geometry, grasping</span></a>
