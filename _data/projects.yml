@@ -77,7 +77,7 @@
   media_webm: "/images/projects/hiveboard-print-to-use.webm"
   media_mp4: "/images/projects/hiveboard-print-to-use.mp4"
   media_poster: "/images/projects/hiveboard-print-to-use.webp"
-  image_alt: "HiveBoard with a ball-valve attachment installed in the hexagonal board"
+  image_alt: "Franka Research 3 turning the blue ball valve on HiveBoard"
   evidence:
     - "12 interchangeable attachments"
     - "13 test conditions"
