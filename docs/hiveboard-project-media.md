@@ -2,7 +2,7 @@
 
 The homepage Research projects section and the Research page use the same
 10-second preview: printing parts, an assembled board with a ball valve,
-and the Macao hand operating the valve.
+and a Franka Research 3 turning the valve.
 
 - Project: https://hiveboard-bench.github.io/
 - Code and hardware: https://github.com/hiveboard-bench/HiveBoard
@@ -17,13 +17,14 @@ and the Macao hand operating the valve.
    Source interval 20–22 seconds at original speed. Crop 800 × 450 at
    (220, 1120) in the 1080 × 1920 source. The board and installed valve are
    stationary during this interval.
-3. **Manipulation, 5–10 seconds.** Same Macao source, interval 26.5–31.5 seconds
-   at original speed. Crop 960 × 540 at (120, 1020), then resize to 800 × 450.
+3. **Manipulation, 5–10 seconds.** Source: https://github.com/hiveboard-bench/hiveboard-bench.github.io/releases/download/v1.0-v1.0-videos/fr3_ball_valve.mov
+   Source interval 5.8–15.8 seconds, played at 2×. After applying the
+   recording's rotation metadata, crop 896 × 504 at (124, 414) in the
+   1450 × 918 source, then resize to 800 × 450.
 
-The printing and manipulation shots are separate recordings, not a continuous
-trial. Straight cuts separate the three shots; footage is not reversed.
-The poster is taken at 3.5 seconds in the edited video and shows the board
-with the valve installed.
+The first five seconds retain the printing and assembly shots from the
+previous MP4. The Franka demonstration is a separate trial. The poster
+is frame 173 (about 7.2 seconds) and shows the gripper turning the valve.
 
 Both video formats are 800 × 450 at 24 fps, with audio and source metadata
 removed. MP4 uses H.264, yuv420p, CRF 26, and fast-start metadata. WebM uses
@@ -33,7 +34,7 @@ VP9, yuv420p, CRF 34, and zero target bitrate. The still uses WebP quality 85.
 
 Both outputs decode completely. Duration, dimensions, frame rate, absence
 of audio, and project media paths were checked. Frames across all three shots
-were inspected to check the board and the hand remain visible within the crop.
+were inspected to check the board and the gripper remain visible within the crop.
 The existing video elements provide autoplay, muted looping, MP4 fallback,
 and reduced-motion handling on both pages.
 
