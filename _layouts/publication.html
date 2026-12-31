@@ -7,6 +7,9 @@ layout: default
       <div class="section-label">{{ page.pubtype | default: page.type | default: "Publication" }}</div>
       <h1 class="page-header__title">{{ page.title }}</h1>
       {% if page.authors %}<p class="publication-header__authors">{{ page.authors | replace: 'Ricardo V. Godoy', '<strong>Ricardo V. Godoy</strong>' }}</p>{% endif %}
+      {% if page.corresponding_author %}
+      <p class="publication-header__venue">Corresponding author: <a href="mailto:{{ page.corresponding_author.email | escape }}">{{ page.corresponding_author.name | escape }}</a></p>
+      {% endif %}
       <p class="publication-header__venue">{{ page.date | date: "%Y" }} <span aria-hidden="true">·</span> {{ page.venue }}</p>
       {% if page.award %}<p class="publication-header__award">{{ page.award }}</p>{% endif %}
     </div>
@@ -46,6 +49,10 @@ layout: default
         {% if abstract_content != "" %}
         <h2 class="publication-abstract-title">Abstract</h2>
         {{ content }}
+        {% endif %}
+        {% if page.show_citation and page.citation %}
+        <h2 class="publication-abstract-title">Citation</h2>
+        <p>{{ page.citation | escape }}</p>
         {% endif %}
       </div>
     </div>
