@@ -1,15 +1,15 @@
 - slug: "shared-autonomy"
   area: "Shared autonomy"
   title: "Open-vocabulary shared autonomy for robotic manipulation"
-  summary: "The operator selects a target with a free-form prompt and controls Spot through arm motion and hand gestures. The robot tracks the target, avoids collisions, and assists the final approach."
+  summary: "The operator specifies a target in a text prompt and guides the robot with arm movements tracked by an RGB-D camera. A model-predictive controller avoids collisions, and a potential field guides the gripper toward the target during the final approach."
   image: "/images/projects/shared-autonomy-hero.jpg"
   media_webm: "/images/publications/open-vocabulary-shared-autonomy.webm"
   media_mp4: "/images/publications/open-vocabulary-shared-autonomy.mp4"
   media_poster: "/images/publications/open-vocabulary-shared-autonomy.webp"
   image_alt: "Camera-based operator interface and Spot manipulating an industrial valve panel"
   evidence:
-    - "All shared-control trials succeeded"
-    - "18 cm minimum obstacle clearance"
+    - "Spot: 17/18 trials with shared autonomy vs. 7/18 with a joystick"
+    - "Fixed-base arm: 12/12 pick-and-place trials with shared autonomy"
   components:
     - "Calibration-free RGB-D teleoperation"
     - "Qwen3-VL and SAM 2 target grounding"
@@ -17,7 +17,8 @@
     - "Potential-field assistance and cuRobo MPC"
   tags: ["Shared autonomy", "Open vocabulary", "MPC"]
   page_url: "/research/#shared-autonomy"
-  publication_url: "https://perception-to-assistance.github.io"
+  publication_url: "/publication/2026SharedAutonomy"
+  project_url: "https://perception-to-assistance.github.io"
   paper_url: "https://arxiv.org/abs/2607.17323"
   video_url: "https://www.youtube.com/watch?v=UNAeSZh0kCU"
 
