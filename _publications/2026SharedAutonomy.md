@@ -8,7 +8,7 @@ corresponding_author:
 show_citation: true
 category: manuscripts
 pubtype: journal
-youtube_embed: UNAeSZh0kCU
+youtube_embed: mSapbgkS7Kg
 main_figure: /images/publications/shared-autonomy-potential-fields-main.webp
 main_figure_alt: "Open-vocabulary shared-autonomy pipeline combining object grounding, obstacle mapping, potential fields, and model-predictive control."
 main_figure_caption: "Perception-to-assistance pipeline for shared and autonomous robotic manipulation."
