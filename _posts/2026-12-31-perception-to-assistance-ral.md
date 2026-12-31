@@ -14,4 +14,4 @@ The operator names the target in a text prompt and moves their arm to guide the 
 
 On Spot, operators completed 17 of 18 valve manipulation and pick-and-place trials with shared autonomy, compared with 7 of 18 using the joystick. On a fixed-base arm, they completed all 12 pick-and-place trials with shared autonomy. Operators reported lower workload with shared autonomy than with joystick control on both robots.
 
-[Project page and videos](https://perception-to-assistance.github.io) · [Preprint](https://arxiv.org/abs/2607.17323)
+[Project page](https://perception-to-assistance.github.io) · [Video](https://youtu.be/mSapbgkS7Kg) · [Preprint](https://arxiv.org/abs/2607.17323)
